@@ -1,0 +1,51 @@
+{
+  "encoder": {
+    "block_feature_dim": 73,
+    "net_feature_dim": 15,
+    "edge_feature_dim": 6,
+    "condition_dim": 13,
+    "hidden_dim": 44,
+    "id_vocab_size": 4096,
+    "id_embedding_dim": 8,
+    "message_layers": 2,
+    "local_layers": 2,
+    "message_mode": "hierarchical_direct",
+    "dropout": 0.1
+  },
+  "experts": {
+    "P1": {
+      "candidate_top_k": 8,
+      "candidate_pool": 64,
+      "correction_scale": 0.25,
+      "dropout": 0.1
+    },
+    "P2": {
+      "candidate_top_k": 12,
+      "candidate_pool": 96,
+      "residual_scale": 0.2,
+      "dropout": 0.1
+    },
+    "P3": {
+      "residual_scale": 0.12,
+      "dropout": 0.1
+    }
+  },
+  "loss": {
+    "voltage_weight": 1.0,
+    "state_weight": 0.0,
+    "tail_weight": 0.5,
+    "boundary_weight": 0.1,
+    "rail_bce_weight": 0.5,
+    "rail_bce_reduction": "rail_class_mean",
+    "huber_beta": 0.02,
+    "tail_fraction": 0.05
+  },
+  "optimizer": {
+    "learning_rate": 0.0003,
+    "weight_decay": 0.0001
+  },
+  "seed": 2027,
+  "expert_epochs": 8,
+  "expert_queries_per_task": 1024,
+  "inference_chunk_size": 16384
+}

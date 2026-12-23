@@ -1,0 +1,16 @@
+# Keep this repository limited to reviewable source and configuration.
+*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/smoke_test.py
+!/baselines/
+!/baselines/*.py
+!/common/
+!/common/*.py
+!/ecgr/
+!/ecgr/*.py
+!/ecgr/config.json
+!/radc/
+!/radc/*.py
+!/radc/config.json

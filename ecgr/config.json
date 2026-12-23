@@ -1,0 +1,28 @@
+{
+  "encoder": {
+    "block_feature_dim": 73,
+    "net_feature_dim": 15,
+    "edge_feature_dim": 6,
+    "condition_dim": 13,
+    "hidden_dim": 44,
+    "id_vocab_size": 4096,
+    "id_embedding_dim": 8,
+    "message_layers": 2,
+    "local_layers": 2,
+    "message_mode": "hierarchical_direct",
+    "dropout": 0.1
+  },
+  "core": {
+    "variant": "full",
+    "excitation_inputs": true,
+    "learned_p1_anchor": false,
+    "target_voltage_response": true
+  },
+  "p1_verified_anchor_weight": 0.5,
+  "readout": {
+    "structure_dim": 138,
+    "observation_dim": 8
+  },
+  "seed": 2027,
+  "core_epochs": 6
+}
